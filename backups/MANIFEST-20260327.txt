@@ -1,0 +1,24 @@
+Homelab Backup — 2026-03-27 03:34:21
+
+Databases (from backup-critical.sh):
+  - homebox-2026-03-27.db
+  - miniflux-postgres-2026-03-27.sql.gz
+  - pihole-2026-03-27.toml
+  - pihole-gravity-2026-03-27.db
+  - vaultwarden-2026-03-27.db
+  - vikunja-2026-03-27.db
+  - wikijs-postgres-2026-03-27.sql.gz
+
+Config archives (from this script):
+  - dashboard.tar.gz
+  - npm-certs.tar.gz
+  - unbound.tar.gz
+  - vikunja-config.tar.gz
+  - wazuh.tar.gz
+
+Archive size: 90 MB
+Encrypted size: 90 MB
+Errors: 0
+
+Not included (too large for git — use MacBook rsync backup):
+  - Uptime Kuma (kuma.db ~489MB)
